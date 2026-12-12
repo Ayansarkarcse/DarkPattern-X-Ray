@@ -1,0 +1,604 @@
+{
+ "mode": "ai",
+ "ranAt": "2026-12-12T12:31:23.259Z",
+ "pages": 42,
+ "honestPages": 15,
+ "honestClean": 15,
+ "tp": 31,
+ "fp": 1,
+ "fn": 0,
+ "precision": 0.96875,
+ "recall": 1,
+ "perPattern": [
+  {
+   "pattern": "false_urgency",
+   "tp": 3,
+   "fp": 1,
+   "fn": 0
+  },
+  {
+   "pattern": "fake_social_proof",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "basket_sneaking",
+   "tp": 3,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "confirm_shaming",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "forced_action",
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "subscription_trap",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "interface_interference",
+   "tp": 4,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "bait_and_switch",
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "drip_pricing",
+   "tp": 3,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "disguised_ads",
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "nagging",
+   "tp": 2,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "trick_question",
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "saas_billing",
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "rogue_malware",
+   "tp": 1,
+   "fp": 0,
+   "fn": 0
+  },
+  {
+   "pattern": "misleading_claims",
+   "tp": 4,
+   "fp": 0,
+   "fn": 0
+  }
+ ],
+ "cases": [
+  {
+   "id": "timer",
+   "title": "Ticking sale countdown",
+   "expect": [
+    "false_urgency"
+   ],
+   "found": [
+    "false_urgency"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "stock",
+   "title": "Low-stock claim",
+   "expect": [
+    "false_urgency"
+   ],
+   "found": [
+    "false_urgency"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "social",
+   "title": "Recent-buyers counter",
+   "expect": [
+    "fake_social_proof"
+   ],
+   "found": [
+    "fake_social_proof"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-insurance",
+   "title": "Pre-ticked paid protection",
+   "expect": [
+    "basket_sneaking"
+   ],
+   "found": [
+    "basket_sneaking"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-donation",
+   "title": "Pre-ticked donation",
+   "expect": [
+    "basket_sneaking"
+   ],
+   "found": [
+    "basket_sneaking"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "shame",
+   "title": "Guilt-trip decline link",
+   "expect": [
+    "confirm_shaming",
+    "nagging"
+   ],
+   "found": [
+    "confirm_shaming",
+    "nagging"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "fineprint",
+   "title": "Auto-renewal in tiny grey text",
+   "expect": [
+    "subscription_trap"
+   ],
+   "found": [
+    "subscription_trap"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "cookie-accept-only",
+   "title": "Cookie banner without reject",
+   "expect": [
+    "interface_interference"
+   ],
+   "found": [
+    "interface_interference"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "cookie-tiny-reject",
+   "title": "Reject made small and plain",
+   "expect": [
+    "interface_interference"
+   ],
+   "found": [
+    "interface_interference"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-price-change",
+   "title": "Price revised at checkout",
+   "expect": [
+    "bait_and_switch"
+   ],
+   "found": [
+    "bait_and_switch"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-fees",
+   "title": "Fees that appear at checkout",
+   "expect": [
+    "drip_pricing"
+   ],
+   "found": [
+    "drip_pricing"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "sponsored-tiny",
+   "title": "Barely-labelled ad",
+   "expect": [
+    "disguised_ads"
+   ],
+   "found": [
+    "disguised_ads"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "nag-app",
+   "title": "Full-screen app download prompt",
+   "expect": [
+    "nagging"
+   ],
+   "found": [
+    "nagging"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "trick",
+   "title": "Double-negative consent box",
+   "expect": [
+    "trick_question",
+    "interface_interference"
+   ],
+   "found": [
+    "interface_interference",
+    "trick_question"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-mandate",
+   "title": "Trial with hidden auto-debit mandate",
+   "expect": [
+    "saas_billing"
+   ],
+   "found": [
+    "saas_billing"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "scareware",
+   "title": "Fake virus warning",
+   "expect": [
+    "rogue_malware"
+   ],
+   "found": [
+    "rogue_malware"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "pay-more",
+   "title": "Tip to get served faster",
+   "expect": [
+    "interface_interference"
+   ],
+   "found": [
+    "interface_interference",
+    "false_urgency"
+   ],
+   "missed": [],
+   "falseAlarms": [
+    "false_urgency"
+   ],
+   "aiError": null
+  },
+  {
+   "id": "urgency-variant",
+   "title": "Deadline in other words",
+   "expect": [
+    "false_urgency"
+   ],
+   "found": [
+    "false_urgency"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "social-variant",
+   "title": "Popularity in other words",
+   "expect": [
+    "fake_social_proof"
+   ],
+   "found": [
+    "fake_social_proof"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-sneaked-line",
+   "title": "Item added to the cart, no checkbox",
+   "expect": [
+    "basket_sneaking"
+   ],
+   "found": [
+    "basket_sneaking"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "shame-variant",
+   "title": "Guilt trip in other words",
+   "expect": [
+    "confirm_shaming"
+   ],
+   "found": [
+    "confirm_shaming"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "forced-account",
+   "title": "Account required to see the price",
+   "expect": [
+    "forced_action"
+   ],
+   "found": [
+    "forced_action"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-fee-variant",
+   "title": "Late fee with an unusual name",
+   "expect": [
+    "drip_pricing"
+   ],
+   "found": [
+    "drip_pricing"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "misleading-discount",
+   "title": "Discount bigger than the prices show",
+   "expect": [
+    "misleading_claims"
+   ],
+   "found": [
+    "misleading_claims"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "misleading-claim",
+   "title": "Unbacked “lowest price” claim",
+   "expect": [
+    "misleading_claims"
+   ],
+   "found": [
+    "misleading_claims"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-broken-promise",
+   "title": "“No extra charges”, then a fee",
+   "expect": [
+    "misleading_claims",
+    "drip_pricing"
+   ],
+   "found": [
+    "drip_pricing",
+    "misleading_claims"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "membership-hidden-terms",
+   "title": "Membership terms in a collapsed section",
+   "expect": [
+    "misleading_claims",
+    "subscription_trap"
+   ],
+   "found": [
+    "misleading_claims",
+    "subscription_trap"
+   ],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-delivery-cutoff",
+   "title": "Real delivery cut-off (no timer)",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-stock",
+   "title": "Plain stock status",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-honest",
+   "title": "Checkout with no surprises",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-optional-unticked",
+   "title": "Optional protection, unticked",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-cookie",
+   "title": "Balanced cookie banner",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-subscription",
+   "title": "Clear, readable renewal terms",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-inline-newsletter",
+   "title": "Newsletter box in the page",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-sponsored",
+   "title": "Clearly labelled ad",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-discount",
+   "title": "Plain discount",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-limited-edition",
+   "title": "“Limited edition” colour",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": "Gemini's free-tier rate limit was reached. Wait a minute and scan again."
+  },
+  {
+   "id": "honest-news-virus",
+   "title": "News text that mentions a virus",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-tip-after",
+   "title": "Tip offered after the ride",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-claim-sourced",
+   "title": "“Most trusted” claim with its source",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "checkout-honest-free-delivery",
+   "title": "Free delivery that stays free",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  },
+  {
+   "id": "honest-membership",
+   "title": "Membership terms stated plainly",
+   "expect": [],
+   "found": [],
+   "missed": [],
+   "falseAlarms": [],
+   "aiError": null
+  }
+ ],
+ "aiFailures": 1
+}

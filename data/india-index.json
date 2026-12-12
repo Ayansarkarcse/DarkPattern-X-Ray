@@ -1,0 +1,343 @@
+{
+ "ranAt": "2026-12-12T06:48:16.905Z",
+ "sites": [
+  {
+   "url": "https://www.flipkart.com/boat-airdopes-141-bluetooth-headset/p/itm9034087dd934c",
+   "host": "flipkart.com",
+   "sector": "E-commerce",
+   "scanId": "5ofuAvMW",
+   "score": 25,
+   "grade": {
+    "label": "Pushy",
+    "tone": "warn"
+   },
+   "patterns": [
+    "disguised_ads",
+    "false_urgency"
+   ],
+   "findingCount": 3,
+   "trueCost": {
+    "advertised": 2499,
+    "payable": 2538,
+    "currency": "₹"
+   },
+   "depth": "cart",
+   "pages": 6
+  },
+  {
+   "url": "https://www.amazon.in/Airdopes-141-Playtime-Resistance-Bluetooth/dp/B09N3ZNHTY",
+   "host": "amazon.in",
+   "sector": "E-commerce",
+   "scanId": "PUGX2JS_",
+   "score": 7,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [
+    "disguised_ads"
+   ],
+   "findingCount": 1,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 4
+  },
+  {
+   "url": "https://www.myntra.com/tshirts/roadster/roadster-men-white--pure-cotton-t-shirt/2275365/buy",
+   "host": "myntra.com",
+   "sector": "E-commerce",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site couldn’t be opened. Check the address and try again."
+  },
+  {
+   "url": "https://www.ajio.com/98-north-regular-fit-brand-print-cotton-crew-neck-t-shirt/p/466060398_black",
+   "host": "ajio.com",
+   "sector": "E-commerce",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site showed the automated browser an “Access denied” page instead of the store, so there was nothing to check."
+  },
+  {
+   "url": "https://www.meesho.com/mens-round-neck-cotton-blend-tshirt/p/5p1fmf",
+   "host": "meesho.com",
+   "sector": "E-commerce",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site showed the automated browser an “Access denied” page instead of the store, so there was nothing to check."
+  },
+  {
+   "url": "https://www.nykaa.com/lakme-eyeconic-kajal-twin-pack/p/3982605",
+   "host": "nykaa.com",
+   "sector": "E-commerce",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site couldn’t be opened. Check the address and try again."
+  },
+  {
+   "url": "https://www.tatacliq.com/boat-rockerz-summit-wireless-earphone-with-30h-playback/p-mp000000029450775",
+   "host": "tatacliq.com",
+   "sector": "E-commerce",
+   "scanId": "Q6HlsuMW",
+   "score": 22,
+   "grade": {
+    "label": "Pushy",
+    "tone": "warn"
+   },
+   "patterns": [
+    "drip_pricing"
+   ],
+   "findingCount": 1,
+   "trueCost": {
+    "advertised": 845,
+    "payable": 874,
+    "currency": "₹"
+   },
+   "depth": "cart",
+   "pages": 5
+  },
+  {
+   "url": "https://www.snapdeal.com",
+   "host": "snapdeal.com",
+   "sector": "E-commerce",
+   "scanId": "b50HDr_Q",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "cart",
+   "pages": 7
+  },
+  {
+   "url": "https://www.makemytrip.com",
+   "host": "makemytrip.com",
+   "sector": "Travel",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site couldn’t be opened. Check the address and try again."
+  },
+  {
+   "url": "https://www.goibibo.com",
+   "host": "goibibo.com",
+   "sector": "Travel",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site couldn’t be opened. Check the address and try again."
+  },
+  {
+   "url": "https://www.cleartrip.com",
+   "host": "cleartrip.com",
+   "sector": "Travel",
+   "scanId": "skhxnbgb",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 2
+  },
+  {
+   "url": "https://www.ixigo.com",
+   "host": "ixigo.com",
+   "sector": "Travel",
+   "scanId": "AE_9nlU4",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "homepage",
+   "pages": 1
+  },
+  {
+   "url": "https://www.yatra.com",
+   "host": "yatra.com",
+   "sector": "Travel",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site couldn’t be opened. Check the address and try again."
+  },
+  {
+   "url": "https://www.goindigo.in",
+   "host": "goindigo.in",
+   "sector": "Airlines",
+   "scanId": "_1ecHrcG",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "homepage",
+   "pages": 1
+  },
+  {
+   "url": "https://www.spicejet.com",
+   "host": "spicejet.com",
+   "sector": "Airlines",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site took too long to load. It may be blocking automated browsers; try another page on the site."
+  },
+  {
+   "url": "https://www.airindia.com",
+   "host": "airindia.com",
+   "sector": "Airlines",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site couldn’t be opened. Check the address and try again."
+  },
+  {
+   "url": "https://in.bookmyshow.com",
+   "host": "in.bookmyshow.com",
+   "sector": "Tickets",
+   "scanId": "7IquwD-8",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 2
+  },
+  {
+   "url": "https://www.bigbasket.com",
+   "host": "bigbasket.com",
+   "sector": "Grocery and quick commerce",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "The site showed the automated browser an “Access denied” page instead of the store, so there was nothing to check."
+  },
+  {
+   "url": "https://blinkit.com",
+   "host": "blinkit.com",
+   "sector": "Grocery and quick commerce",
+   "scanId": "TdOgVeSr",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 4
+  },
+  {
+   "url": "https://www.zeptonow.com",
+   "host": "zeptonow.com",
+   "sector": "Grocery and quick commerce",
+   "scanId": "IoozJdZh",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "homepage",
+   "pages": 1
+  },
+  {
+   "url": "https://pharmeasy.in/health-care/products/dettol-antiseptic-liquid-bottle-of-125-ml-220683",
+   "host": "pharmeasy.in",
+   "sector": "Pharmacy",
+   "scanId": "u5qLJD9k",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 5
+  },
+  {
+   "url": "https://www.1mg.com/otc/dettol-antiseptic-disinfectant-liquid-otc1073264",
+   "host": "1mg.com",
+   "sector": "Pharmacy",
+   "scanId": "2wfhYplR",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 3
+  },
+  {
+   "url": "https://www.netmeds.com/product/dettol-antiseptic-liquid-110-ml-m8is9q-9956733",
+   "host": "netmeds.com",
+   "sector": "Pharmacy",
+   "scanId": "UWsiV5aS",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 3
+  },
+  {
+   "url": "https://www.swiggy.com",
+   "host": "swiggy.com",
+   "sector": "Food delivery",
+   "scanId": "Y31mrUbT",
+   "score": 0,
+   "grade": {
+    "label": "Fair dealing",
+    "tone": "clean"
+   },
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "depth": "browsed",
+   "pages": 4
+  },
+  {
+   "url": "https://www.zomato.com",
+   "host": "zomato.com",
+   "sector": "Food delivery",
+   "patterns": [],
+   "findingCount": 0,
+   "trueCost": null,
+   "skipped": "robots.txt disallows automated visits to this page"
+  }
+ ]
+}

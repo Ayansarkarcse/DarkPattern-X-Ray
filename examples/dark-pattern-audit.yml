@@ -1,0 +1,28 @@
+# Example GitHub Actions workflow: fail a pull request's preview if the checkout flow
+# picks up a dark pattern. Copy to .github/workflows/ in your shop's repository.
+#
+# It needs a DarkPattern X-Ray server that can reach your preview site. Set:
+#   XRAY_SERVER   repository variable, e.g. https://xray.example.org
+#   PREVIEW_URL   the product page of your preview deployment
+name: Dark pattern check
+on: [pull_request]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: your-org/darkpattern-xray   # wherever you keep this project
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check the purchase path
+        env:
+          XRAY_SERVER: ${{ vars.XRAY_SERVER }}
+        run: node scripts/audit.mjs "${{ vars.PREVIEW_URL }}" --out dark-pattern-audit.md
+      - name: Keep the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: dark-pattern-audit
+          path: dark-pattern-audit.md

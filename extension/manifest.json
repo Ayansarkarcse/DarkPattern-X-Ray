@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "DarkPattern X-Ray",
+  "version": "2.2.0",
+  "description": "Circles manipulative design on the page you're on, unticks sneaked-in extras, catches fake countdowns and reminds you before free trials renew.",
+  "action": {
+    "default_title": "X-Ray this page",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" }
+  },
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" },
+  "background": { "service_worker": "background.js" },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+X", "mac": "Alt+Shift+X" },
+      "description": "X-Ray the page you're on"
+    }
+  },
+  "permissions": ["activeTab", "scripting", "storage", "alarms", "notifications", "contextMenus", "downloads"],
+  "optional_host_permissions": ["<all_urls>"]
+}
