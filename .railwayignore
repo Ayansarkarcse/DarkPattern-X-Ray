@@ -1,0 +1,8 @@
+# Keep `railway up` uploads small; secrets stay local
+**/.env
+**/.env.*
+!.env.example
+node_modules
+.next
+.old-ignores
+data

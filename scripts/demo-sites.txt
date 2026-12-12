@@ -1,0 +1,3 @@
+# The two built-in demo stores. Use this to try the batch runner without visiting real sites.
+Demo e-commerce, http://localhost:3210/demo/shop
+Demo e-commerce, http://localhost:3210/demo/fair

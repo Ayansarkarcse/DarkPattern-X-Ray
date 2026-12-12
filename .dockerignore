@@ -1,0 +1,13 @@
+# secrets and local state never go into the image
+**/.env
+**/.env.*
+!.env.example
+# rebuilt inside the image
+node_modules
+.next
+# not needed to run the app
+.git
+.old-ignores
+*.md
+!README.md
+data

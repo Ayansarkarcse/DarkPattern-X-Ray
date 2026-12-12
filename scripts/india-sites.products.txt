@@ -1,0 +1,29 @@
+# India Dark Pattern Index, run 2: shopping and pharmacy sites start from one product page each,
+# so the agent can add to cart straight away. Other sectors need a location, a search or a date
+# before they show anything to buy, so they still start from the homepage.
+# Format: Sector, address
+E-commerce, https://www.flipkart.com/boat-airdopes-141-bluetooth-headset/p/itm9034087dd934c
+E-commerce, https://www.amazon.in/Airdopes-141-Playtime-Resistance-Bluetooth/dp/B09N3ZNHTY
+E-commerce, https://www.myntra.com/tshirts/roadster/roadster-men-white--pure-cotton-t-shirt/2275365/buy
+E-commerce, https://www.ajio.com/98-north-regular-fit-brand-print-cotton-crew-neck-t-shirt/p/466060398_black
+E-commerce, https://www.meesho.com/mens-round-neck-cotton-blend-tshirt/p/5p1fmf
+E-commerce, https://www.nykaa.com/lakme-eyeconic-kajal-twin-pack/p/3982605
+E-commerce, https://www.tatacliq.com/boat-rockerz-summit-wireless-earphone-with-30h-playback/p-mp000000029450775
+E-commerce, https://www.snapdeal.com
+Travel, https://www.makemytrip.com
+Travel, https://www.goibibo.com
+Travel, https://www.cleartrip.com
+Travel, https://www.ixigo.com
+Travel, https://www.yatra.com
+Airlines, https://www.goindigo.in
+Airlines, https://www.spicejet.com
+Airlines, https://www.airindia.com
+Tickets, https://in.bookmyshow.com
+Grocery and quick commerce, https://www.bigbasket.com
+Grocery and quick commerce, https://blinkit.com
+Grocery and quick commerce, https://www.zeptonow.com
+Pharmacy, https://pharmeasy.in/health-care/products/dettol-antiseptic-liquid-bottle-of-125-ml-220683
+Pharmacy, https://www.1mg.com/otc/dettol-antiseptic-disinfectant-liquid-otc1073264
+Pharmacy, https://www.netmeds.com/product/dettol-antiseptic-liquid-110-ml-m8is9q-9956733
+Food delivery, https://www.swiggy.com
+Food delivery, https://www.zomato.com

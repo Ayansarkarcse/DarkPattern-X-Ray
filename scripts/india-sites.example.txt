@@ -1,0 +1,32 @@
+# Example list for the India Dark Pattern Index. Review before running:
+# - Read each site's terms of service. The batch runner also obeys robots.txt and skips pages it disallows.
+# - Start from a product page where you can (homepages often need a location or login first).
+# - Sites that need a login, an OTP or an app will be reported as "not scanned"; say so in your results.
+# - Results are observations on the day, not findings of wrongdoing. Offer companies a right of reply.
+#
+# Format: Sector, address
+E-commerce, https://www.flipkart.com
+E-commerce, https://www.amazon.in
+E-commerce, https://www.myntra.com
+E-commerce, https://www.ajio.com
+E-commerce, https://www.meesho.com
+E-commerce, https://www.nykaa.com
+E-commerce, https://www.tatacliq.com
+E-commerce, https://www.snapdeal.com
+Travel, https://www.makemytrip.com
+Travel, https://www.goibibo.com
+Travel, https://www.cleartrip.com
+Travel, https://www.ixigo.com
+Travel, https://www.yatra.com
+Airlines, https://www.goindigo.in
+Airlines, https://www.spicejet.com
+Airlines, https://www.airindia.com
+Tickets, https://in.bookmyshow.com
+Grocery and quick commerce, https://www.bigbasket.com
+Grocery and quick commerce, https://blinkit.com
+Grocery and quick commerce, https://www.zeptonow.com
+Pharmacy, https://pharmeasy.in
+Pharmacy, https://www.1mg.com
+Pharmacy, https://www.netmeds.com
+Food delivery, https://www.swiggy.com
+Food delivery, https://www.zomato.com
