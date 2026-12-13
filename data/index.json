@@ -1,1 +1,452 @@
-[{"id": "GpqLVKiq", "url": "http://localhost:3210/demo/fair/account", "host": "localhost:3210", "createdAt": "2026-12-12T12:34:05.122Z", "demo": true, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 3, "trueCost": null}, {"id": "kozRgOzp", "url": "http://localhost:3210/demo/shop", "host": "localhost:3210", "createdAt": "2026-12-12T12:33:43.678Z", "demo": true, "score": 100, "grade": {"label": "Predatory", "tone": "bad"}, "patterns": ["false_urgency", "misleading_claims", "fake_social_proof", "disguised_ads", "confirm_shaming", "nagging", "interface_interference", "basket_sneaking", "rogue_malware", "trick_question", "subscription_trap", "saas_billing", "drip_pricing", "bait_and_switch"], "findingCount": 27, "steps": 5, "trueCost": {"advertised": 1999, "payable": 2754, "currency": "\u20b9"}}, {"id": "OdftXg8-", "url": "https://www.flipkart.com/shivaay-nano-glass-digital-remote-prosumer-drones/p/itmbe7bb08569728?pid=ACCHMKTBGPBQUK4V&lid=LSTACCHMKTBGPBQUK4VUKGNLZ&marketplace=FLIPKART&cmpid=content_screen-guard_8965229", "host": "flipkart.com", "createdAt": "2026-12-12T12:26:05.240Z", "demo": false, "score": 44, "grade": {"label": "Manipulative", "tone": "bad"}, "patterns": ["misleading_claims", "drip_pricing"], "findingCount": 2, "steps": 5, "trueCost": {"advertised": 198, "payable": 208, "currency": "\u20b9"}}, {"id": "qugF0T8c", "url": "http://localhost:3210/demo/fair", "host": "localhost:3210", "createdAt": "2026-12-12T12:18:51.842Z", "demo": true, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 4, "trueCost": null}, {"id": "oz0OKibn", "url": "http://localhost:3210/demo/fair/membership", "host": "localhost:3210", "createdAt": "2026-12-12T12:18:20.915Z", "demo": true, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 2, "trueCost": null}, {"id": "eNMxrJYQ", "url": "http://localhost:3210/demo/shop/membership", "host": "localhost:3210", "createdAt": "2026-12-12T12:18:14.523Z", "demo": true, "score": 82, "grade": {"label": "Predatory", "tone": "bad"}, "patterns": ["misleading_claims", "subscription_trap", "saas_billing"], "findingCount": 9, "steps": 2, "trueCost": null}, {"id": "Zx1-E6f1", "url": "http://localhost:3210/demo/shop/account", "host": "localhost:3210", "createdAt": "2026-12-12T10:11:21.036Z", "demo": true, "score": 100, "grade": {"label": "Predatory", "tone": "bad"}, "patterns": ["interface_interference", "confirm_shaming", "false_urgency", "forced_action", "subscription_trap", "nagging"], "findingCount": 12, "steps": 6, "trueCost": null}, {"id": "Uz8pKvEf", "url": "https://www.amazon.in/POPIO-Tempered-Screen-Protector-Samsung/dp/B09MKJN2NB?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&smid=A1V5EIP08YVKAN&th=1", "host": "amazon.in", "createdAt": "2026-12-12T09:47:37.473Z", "demo": false, "score": 21, "grade": {"label": "Pushy", "tone": "warn"}, "patterns": ["disguised_ads", "false_urgency"], "findingCount": 2, "steps": 5, "trueCost": null}, {"id": "Y0fE1tvo", "url": "https://www.flipkart.com/freecultr-men-brief/p/itm19cf0aff4f106?pid=TRKFQFGEQKFV27XD&lid=LSTTRKFQFGEQKFV27XDNURE97&marketplace=FLIPKART&store=clo&srno=b_1_1&otracker=browse&fm=organic&iid=141ed0db-473f-4f61-b424-296996872126.TRKFQFGEQKFV27XD.SEARCH&ppt=browse&ppn=browse&ssid=n7mni7llvfwnd4ow1797067698225&ov_redirect=true", "host": "flipkart.com", "createdAt": "2026-12-12T09:30:59.292Z", "demo": false, "score": 43, "grade": {"label": "Manipulative", "tone": "bad"}, "patterns": ["disguised_ads", "false_urgency", "drip_pricing"], "findingCount": 3, "steps": 6, "trueCost": null}, {"id": "fxSzUrQc", "url": "https://www.flipkart.com/denver-honour-perfume-premium-long-lasting-eau-de-parfum-100-ml/p/itm3c98fa7fdc37a?pid=PEREHHCST5QYAPRG&lid=LSTPEREHHCST5QYAPRGS3CTER&marketplace=FLIPKART&store=g9b&srno=b_1_1&otracker=browse&fm=organic&iid=7c5e5e9b-c156-4740-a9cc-af8ce6629276.PEREHHCST5QYAPRG.SEARCH&ppt=hp&ppn=homepage&ssid=zm0p03v1bv7mthj41797060947258&ov_redirect=true&ov_redirect=true", "host": "flipkart.com", "createdAt": "2026-12-12T07:54:49.195Z", "demo": false, "score": 29, "grade": {"label": "Pushy", "tone": "warn"}, "patterns": ["disguised_ads", "drip_pricing"], "findingCount": 2, "steps": 4, "trueCost": {"advertised": 420, "payable": 430, "currency": "\u20b9"}}, {"id": "Y31mrUbT", "url": "https://www.swiggy.com/", "host": "swiggy.com", "createdAt": "2026-12-12T06:48:11.645Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 4, "trueCost": null}, {"id": "UWsiV5aS", "url": "https://www.netmeds.com/product/dettol-antiseptic-liquid-110-ml-m8is9q-9956733", "host": "netmeds.com", "createdAt": "2026-12-12T06:47:36.808Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 3, "trueCost": null}, {"id": "2wfhYplR", "url": "https://www.1mg.com/otc/dettol-antiseptic-disinfectant-liquid-otc1073264", "host": "1mg.com", "createdAt": "2026-12-12T06:47:07.634Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 3, "trueCost": null}, {"id": "u5qLJD9k", "url": "https://pharmeasy.in/health-care/products/dettol-antiseptic-liquid-bottle-of-125-ml-220683", "host": "pharmeasy.in", "createdAt": "2026-12-12T06:46:42.881Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 5, "trueCost": null}, {"id": "IoozJdZh", "url": "https://www.zeptonow.com/", "host": "zeptonow.com", "createdAt": "2026-12-12T06:45:51.864Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 1, "trueCost": null}, {"id": "TdOgVeSr", "url": "https://blinkit.com/", "host": "blinkit.com", "createdAt": "2026-12-12T06:45:42.819Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 4, "trueCost": null}, {"id": "7IquwD-8", "url": "https://in.bookmyshow.com/", "host": "in.bookmyshow.com", "createdAt": "2026-12-12T06:44:54.636Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 2, "trueCost": null}, {"id": "_1ecHrcG", "url": "https://www.goindigo.in/", "host": "goindigo.in", "createdAt": "2026-12-12T06:43:39.915Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 1, "trueCost": null}, {"id": "AE_9nlU4", "url": "https://www.ixigo.com/", "host": "ixigo.com", "createdAt": "2026-12-12T06:43:24.261Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 1, "trueCost": null}, {"id": "skhxnbgb", "url": "https://www.cleartrip.com/", "host": "cleartrip.com", "createdAt": "2026-12-12T06:43:13.198Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 2, "trueCost": null}, {"id": "b50HDr_Q", "url": "https://www.snapdeal.com/", "host": "snapdeal.com", "createdAt": "2026-12-12T06:42:41.652Z", "demo": false, "score": 0, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": [], "findingCount": 0, "steps": 7, "trueCost": null}, {"id": "Q6HlsuMW", "url": "https://www.tatacliq.com/boat-rockerz-summit-wireless-earphone-with-30h-playback/p-mp000000029450775", "host": "tatacliq.com", "createdAt": "2026-12-12T06:41:48.073Z", "demo": false, "score": 22, "grade": {"label": "Pushy", "tone": "warn"}, "patterns": ["drip_pricing"], "findingCount": 1, "steps": 5, "trueCost": {"advertised": 845, "payable": 874, "currency": "\u20b9"}}, {"id": "PUGX2JS_", "url": "https://www.amazon.in/Airdopes-141-Playtime-Resistance-Bluetooth/dp/B09N3ZNHTY", "host": "amazon.in", "createdAt": "2026-12-12T06:40:25.345Z", "demo": false, "score": 7, "grade": {"label": "Fair dealing", "tone": "clean"}, "patterns": ["disguised_ads"], "findingCount": 1, "steps": 4, "trueCost": null}, {"id": "5ofuAvMW", "url": "https://www.flipkart.com/boat-airdopes-141-bluetooth-headset/p/itm9034087dd934c", "host": "flipkart.com", "createdAt": "2026-12-12T06:39:32.545Z", "demo": false, "score": 25, "grade": {"label": "Pushy", "tone": "warn"}, "patterns": ["disguised_ads", "false_urgency"], "findingCount": 3, "steps": 6, "trueCost": {"advertised": 2499, "payable": 2538, "currency": "\u20b9"}}]
+[
+  {
+    "id": "GpqLVKiq",
+    "url": "http://localhost:3210/demo/fair/account",
+    "host": "localhost:3210",
+    "createdAt": "2026-12-12T12:34:05.122Z",
+    "demo": true,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 3,
+    "trueCost": null
+  },
+  {
+    "id": "kozRgOzp",
+    "url": "http://localhost:3210/demo/shop",
+    "host": "localhost:3210",
+    "createdAt": "2026-12-12T12:33:43.678Z",
+    "demo": true,
+    "score": 100,
+    "grade": {
+      "label": "Predatory",
+      "tone": "bad"
+    },
+    "patterns": [
+      "false_urgency",
+      "misleading_claims",
+      "fake_social_proof",
+      "disguised_ads",
+      "confirm_shaming",
+      "nagging",
+      "interface_interference",
+      "basket_sneaking",
+      "rogue_malware",
+      "trick_question",
+      "subscription_trap",
+      "saas_billing",
+      "drip_pricing",
+      "bait_and_switch"
+    ],
+    "findingCount": 27,
+    "steps": 5,
+    "trueCost": {
+      "advertised": 1999,
+      "payable": 2754,
+      "currency": "\u20b9"
+    }
+  },
+  {
+    "id": "OdftXg8-",
+    "url": "https://www.flipkart.com/shivaay-nano-glass-digital-remote-prosumer-drones/p/itmbe7bb08569728?pid=ACCHMKTBGPBQUK4V&lid=LSTACCHMKTBGPBQUK4VUKGNLZ&marketplace=FLIPKART&cmpid=content_screen-guard_8965229",
+    "host": "flipkart.com",
+    "createdAt": "2026-12-12T12:26:05.240Z",
+    "demo": false,
+    "score": 44,
+    "grade": {
+      "label": "Manipulative",
+      "tone": "bad"
+    },
+    "patterns": [
+      "misleading_claims",
+      "drip_pricing"
+    ],
+    "findingCount": 2,
+    "steps": 5,
+    "trueCost": {
+      "advertised": 198,
+      "payable": 208,
+      "currency": "\u20b9"
+    }
+  },
+  {
+    "id": "qugF0T8c",
+    "url": "http://localhost:3210/demo/fair",
+    "host": "localhost:3210",
+    "createdAt": "2026-12-12T12:18:51.842Z",
+    "demo": true,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 4,
+    "trueCost": null
+  },
+  {
+    "id": "oz0OKibn",
+    "url": "http://localhost:3210/demo/fair/membership",
+    "host": "localhost:3210",
+    "createdAt": "2026-12-12T12:18:20.915Z",
+    "demo": true,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 2,
+    "trueCost": null
+  },
+  {
+    "id": "eNMxrJYQ",
+    "url": "http://localhost:3210/demo/shop/membership",
+    "host": "localhost:3210",
+    "createdAt": "2026-12-12T12:18:14.523Z",
+    "demo": true,
+    "score": 82,
+    "grade": {
+      "label": "Predatory",
+      "tone": "bad"
+    },
+    "patterns": [
+      "misleading_claims",
+      "subscription_trap",
+      "saas_billing"
+    ],
+    "findingCount": 9,
+    "steps": 2,
+    "trueCost": null
+  },
+  {
+    "id": "Zx1-E6f1",
+    "url": "http://localhost:3210/demo/shop/account",
+    "host": "localhost:3210",
+    "createdAt": "2026-12-12T10:11:21.036Z",
+    "demo": true,
+    "score": 100,
+    "grade": {
+      "label": "Predatory",
+      "tone": "bad"
+    },
+    "patterns": [
+      "interface_interference",
+      "confirm_shaming",
+      "false_urgency",
+      "forced_action",
+      "subscription_trap",
+      "nagging"
+    ],
+    "findingCount": 12,
+    "steps": 6,
+    "trueCost": null
+  },
+  {
+    "id": "Uz8pKvEf",
+    "url": "https://www.amazon.in/POPIO-Tempered-Screen-Protector-Samsung/dp/B09MKJN2NB?source=ps-sl-shoppingads-lpcontext&ref_=fplfs&smid=A1V5EIP08YVKAN&th=1",
+    "host": "amazon.in",
+    "createdAt": "2026-12-12T09:47:37.473Z",
+    "demo": false,
+    "score": 21,
+    "grade": {
+      "label": "Pushy",
+      "tone": "warn"
+    },
+    "patterns": [
+      "disguised_ads",
+      "false_urgency"
+    ],
+    "findingCount": 2,
+    "steps": 5,
+    "trueCost": null
+  },
+  {
+    "id": "Y0fE1tvo",
+    "url": "https://www.flipkart.com/freecultr-men-brief/p/itm19cf0aff4f106?pid=TRKFQFGEQKFV27XD&lid=LSTTRKFQFGEQKFV27XDNURE97&marketplace=FLIPKART&store=clo&srno=b_1_1&otracker=browse&fm=organic&iid=141ed0db-473f-4f61-b424-296996872126.TRKFQFGEQKFV27XD.SEARCH&ppt=browse&ppn=browse&ssid=n7mni7llvfwnd4ow1797067698225&ov_redirect=true",
+    "host": "flipkart.com",
+    "createdAt": "2026-12-12T09:30:59.292Z",
+    "demo": false,
+    "score": 43,
+    "grade": {
+      "label": "Manipulative",
+      "tone": "bad"
+    },
+    "patterns": [
+      "disguised_ads",
+      "false_urgency",
+      "drip_pricing"
+    ],
+    "findingCount": 3,
+    "steps": 6,
+    "trueCost": null
+  },
+  {
+    "id": "fxSzUrQc",
+    "url": "https://www.flipkart.com/denver-honour-perfume-premium-long-lasting-eau-de-parfum-100-ml/p/itm3c98fa7fdc37a?pid=PEREHHCST5QYAPRG&lid=LSTPEREHHCST5QYAPRGS3CTER&marketplace=FLIPKART&store=g9b&srno=b_1_1&otracker=browse&fm=organic&iid=7c5e5e9b-c156-4740-a9cc-af8ce6629276.PEREHHCST5QYAPRG.SEARCH&ppt=hp&ppn=homepage&ssid=zm0p03v1bv7mthj41797060947258&ov_redirect=true&ov_redirect=true",
+    "host": "flipkart.com",
+    "createdAt": "2026-12-12T07:54:49.195Z",
+    "demo": false,
+    "score": 29,
+    "grade": {
+      "label": "Pushy",
+      "tone": "warn"
+    },
+    "patterns": [
+      "disguised_ads",
+      "drip_pricing"
+    ],
+    "findingCount": 2,
+    "steps": 4,
+    "trueCost": {
+      "advertised": 420,
+      "payable": 430,
+      "currency": "\u20b9"
+    }
+  },
+  {
+    "id": "Y31mrUbT",
+    "url": "https://www.swiggy.com/",
+    "host": "swiggy.com",
+    "createdAt": "2026-12-12T06:48:11.645Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 4,
+    "trueCost": null
+  },
+  {
+    "id": "UWsiV5aS",
+    "url": "https://www.netmeds.com/product/dettol-antiseptic-liquid-110-ml-m8is9q-9956733",
+    "host": "netmeds.com",
+    "createdAt": "2026-12-12T06:47:36.808Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 3,
+    "trueCost": null
+  },
+  {
+    "id": "2wfhYplR",
+    "url": "https://www.1mg.com/otc/dettol-antiseptic-disinfectant-liquid-otc1073264",
+    "host": "1mg.com",
+    "createdAt": "2026-12-12T06:47:07.634Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 3,
+    "trueCost": null
+  },
+  {
+    "id": "u5qLJD9k",
+    "url": "https://pharmeasy.in/health-care/products/dettol-antiseptic-liquid-bottle-of-125-ml-220683",
+    "host": "pharmeasy.in",
+    "createdAt": "2026-12-12T06:46:42.881Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 5,
+    "trueCost": null
+  },
+  {
+    "id": "IoozJdZh",
+    "url": "https://www.zeptonow.com/",
+    "host": "zeptonow.com",
+    "createdAt": "2026-12-12T06:45:51.864Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 1,
+    "trueCost": null
+  },
+  {
+    "id": "TdOgVeSr",
+    "url": "https://blinkit.com/",
+    "host": "blinkit.com",
+    "createdAt": "2026-12-12T06:45:42.819Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 4,
+    "trueCost": null
+  },
+  {
+    "id": "7IquwD-8",
+    "url": "https://in.bookmyshow.com/",
+    "host": "in.bookmyshow.com",
+    "createdAt": "2026-12-12T06:44:54.636Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 2,
+    "trueCost": null
+  },
+  {
+    "id": "_1ecHrcG",
+    "url": "https://www.goindigo.in/",
+    "host": "goindigo.in",
+    "createdAt": "2026-12-12T06:43:39.915Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 1,
+    "trueCost": null
+  },
+  {
+    "id": "AE_9nlU4",
+    "url": "https://www.ixigo.com/",
+    "host": "ixigo.com",
+    "createdAt": "2026-12-12T06:43:24.261Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 1,
+    "trueCost": null
+  },
+  {
+    "id": "skhxnbgb",
+    "url": "https://www.cleartrip.com/",
+    "host": "cleartrip.com",
+    "createdAt": "2026-12-12T06:43:13.198Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 2,
+    "trueCost": null
+  },
+  {
+    "id": "b50HDr_Q",
+    "url": "https://www.snapdeal.com/",
+    "host": "snapdeal.com",
+    "createdAt": "2026-12-12T06:42:41.652Z",
+    "demo": false,
+    "score": 0,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [],
+    "findingCount": 0,
+    "steps": 7,
+    "trueCost": null
+  },
+  {
+    "id": "Q6HlsuMW",
+    "url": "https://www.tatacliq.com/boat-rockerz-summit-wireless-earphone-with-30h-playback/p-mp000000029450775",
+    "host": "tatacliq.com",
+    "createdAt": "2026-12-12T06:41:48.073Z",
+    "demo": false,
+    "score": 22,
+    "grade": {
+      "label": "Pushy",
+      "tone": "warn"
+    },
+    "patterns": [
+      "drip_pricing"
+    ],
+    "findingCount": 1,
+    "steps": 5,
+    "trueCost": {
+      "advertised": 845,
+      "payable": 874,
+      "currency": "\u20b9"
+    }
+  },
+  {
+    "id": "PUGX2JS_",
+    "url": "https://www.amazon.in/Airdopes-141-Playtime-Resistance-Bluetooth/dp/B09N3ZNHTY",
+    "host": "amazon.in",
+    "createdAt": "2026-12-12T06:40:25.345Z",
+    "demo": false,
+    "score": 7,
+    "grade": {
+      "label": "Fair dealing",
+      "tone": "clean"
+    },
+    "patterns": [
+      "disguised_ads"
+    ],
+    "findingCount": 1,
+    "steps": 4,
+    "trueCost": null
+  },
+  {
+    "id": "5ofuAvMW",
+    "url": "https://www.flipkart.com/boat-airdopes-141-bluetooth-headset/p/itm9034087dd934c",
+    "host": "flipkart.com",
+    "createdAt": "2026-12-12T06:39:32.545Z",
+    "demo": false,
+    "score": 25,
+    "grade": {
+      "label": "Pushy",
+      "tone": "warn"
+    },
+    "patterns": [
+      "disguised_ads",
+      "false_urgency"
+    ],
+    "findingCount": 3,
+    "steps": 6,
+    "trueCost": {
+      "advertised": 2499,
+      "payable": 2538,
+      "currency": "\u20b9"
+    }
+  }
+]

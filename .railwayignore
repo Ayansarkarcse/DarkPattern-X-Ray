@@ -4,5 +4,4 @@
 !.env.example
 node_modules
 .next
-.old-ignores
 data
